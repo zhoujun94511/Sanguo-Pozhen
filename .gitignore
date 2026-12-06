@@ -1,0 +1,26 @@
+# 依赖与本机缓存（提交前必须排除）
+node_modules/
+.vite/
+coverage/
+
+diagnostics/
+.agents/
+skills-lock.json
+
+# IDE 与编辑器配置
+.idea/
+.vscode/
+*.iml
+
+# 构建输出与未压缩本地原始素材（单文件离线产物仅通过 GitHub Release 分发；docs/index.html 为 GitHub Pages 入口，予以保留）
+sanguo-pozhen/dist/
+sanguo-pozhen/dist-web/
+sanguo-pozhen/resources/
+
+# 临时文件与系统垃圾
+*.log
+*.tmp
+*.tmp-*
+.DS_Store
+Thumbs.db
+Desktop.ini

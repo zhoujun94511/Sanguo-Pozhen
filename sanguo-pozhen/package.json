@@ -1,0 +1,47 @@
+{
+  "name": "sanguo-pozhen",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "description": "三国·破阵 — Three.js 轻写实三国无双 3D 动作游戏（Vue 3 + TypeScript + Vite + Pinia + Three.js）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prepare:assets": "node scripts/build-glb-runtime.mjs",
+    "check:assets": "node scripts/check-assets.mjs",
+    "audit": "node scripts/static-audit.mjs",
+    "i18n:check": "node scripts/check-i18n.mjs",
+    "check": "node scripts/prebuild-check.mjs",
+    "type-check": "vue-tsc --noEmit",
+    "test:sim": "node checks/sim-regression.mjs",
+    "test": "vitest run && npm run test:sim",
+    "build": "vite build",
+    "build:single": "vite build --config vite.single.config.ts && node scripts/finalize-single.mjs",
+    "verify:single": "node scripts/verify-single.mjs",
+    "gate": "npm run prepare:assets && npm run check:assets && npm run audit && npm run i18n:check && npm run check && npm run type-check && npm test && npm run build && npm run build:single && npm run verify:single"
+  },
+  "dependencies": {
+    "pinia": "3.0.4",
+    "three": "0.186.0",
+    "vue": "3.5.13"
+  },
+  "overrides": {
+    "sharp": "$sharp"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@types/node": "^22.15.0",
+    "@types/three": "0.186.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "esbuild": "^0.24.2",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "0.34.5",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.11",
+    "vite-plugin-singlefile": "^2.0.3",
+    "vitest": "^2.1.9",
+    "vue-tsc": "^2.2.0"
+  }
+}

@@ -1,0 +1,157 @@
+// 赤壁 (Red Cliffs, winter 208 AD) — pure simulation map definition.
+const HW = 74;
+const RIVER = (z) => 120 + 5 * Math.sin(z * 0.013 + 0.4) + z * 0.012;
+const shore = (z) => RIVER(z) - HW;
+const WY = -0.2;
+const ALTAR = [-6, -160];
+const ALTAR_H = 7;
+const GATE = [22, -42];
+const TENT = [-12, 130];
+const boat = (z) => [shore(z) - 1.5, z];
+
+export default {
+  id: 'chibi',
+  name: { zh: '赤壁', en: 'Red Cliffs' },
+  grid: [-130, -228, 214, 230],
+  pieces: [
+    { id: 'altar', ell: [-6, -166, 30, 22], h: ALTAR_H, edge: 2, drop: 0 },
+    {
+      id: 'ramp',
+      path: [
+        [13, -150, 5.5, ALTAR_H],
+        [21, -139, 5.5, 3.6],
+        [26, -128, 6, 0],
+      ],
+      rise: 1.5,
+      drop: 0,
+    },
+    { id: 'beach', rect: [-44, -130, 76, -52], h: 0, edge: 2, rise: 24, drop: -127 },
+    { id: 'neck', rect: [4, -58, 76, -30], h: 0, edge: 1.5, rise: 26 },
+    { id: 'camp', rect: [-24, -34, 76, 58], h: 0, edge: 2, rise: 12 },
+    { id: 'wulin', rect: [-44, 56, 34, 148], h: (x, z) => Math.max(0, (z - 58) / 24), edge: 3, rise: 5 },
+    {
+      id: 'huarong',
+      path: [
+        [-14, 140, 12, 3.4],
+        [-24, 160, 8, 4.2],
+        [-34, 180, 6, 4.8],
+        [-44, 200, 5, 5.4],
+      ],
+      edge: 1,
+      rise: 14,
+    },
+  ],
+  carve: [
+    [2, -43, 14, -41],
+    [30, -43, 60, -41],
+  ],
+  props: [
+    [-15, -169, 3, -151],
+    [-44, -53, 5, -44],
+    [-8.6, -171.6, -3.4, -148.4],
+    [-10.5, 25.5, 2.5, 34.5],
+    [-20.5, 124.5, -3.5, 135.5],
+    ...[-112, -96, -80].map((z) => [boat(z)[0] - 5.5, z - 1.8, boat(z)[0] + 4, z + 1.8]),
+  ],
+  zones: [
+    { id: 'nanping', name: { zh: '七星坛', en: 'Altar of the Seven Stars' }, x: -6, z: -166, r: 28 },
+    { id: 'beach', name: { zh: '江岸', en: 'Riverbank Landing' }, x: 12, z: -91, w: 100, d: 78 },
+    { id: 'shuizhai', name: { zh: '曹军水寨', en: 'Cao Water Camp' }, x: 20, z: 8, w: 92, d: 100 },
+    { id: 'wulin', name: { zh: '乌林', en: 'Wulin' }, x: -6, z: 102, w: 80, d: 88 },
+    { id: 'huarong', name: { zh: '华容道', en: 'Huarong Road' }, x: -30, z: 174, w: 44, d: 52 },
+  ],
+  route: [
+    [4, -182],
+    [13, -166],
+    [13, -150],
+    [21, -139],
+    [26, -128],
+    [24, -104],
+    [20, -76],
+    [22, -54],
+    [22, -42],
+    [18, -14],
+    [10, 22],
+    [2, 58],
+    [-6, 92],
+    [-10, 116],
+    [-14, 140],
+    [-24, 160],
+    [-34, 180],
+    [-44, 200],
+  ],
+  gates: {
+    shuizhai: { rect: [13, -43.5, 31, -40.5], name: { zh: '水寨门', en: 'Water Camp Gate' }, kind: 'barricade', at: [22, -42, 0, 8] },
+  },
+  anchors: { altar: ALTAR, gate: GATE, boat: boat(-96), tent: TENT, mouth: [-24, 160], road: [-44, 200] },
+  spawn: { story: { x: 0, z: -181, yaw: 0, tilt: -0.06 }, free: { x: 8, z: -90, yaw: 0 } },
+  water: {
+    along: 'z',
+    c: RIVER,
+    hw: HW,
+    bed: [2.4, 0.45],
+    stones: 0,
+    y: WY,
+    tint: { deep: 0x050b16, shallow: 0x102032, sun: [0.35, 0.42, 0.58] },
+  },
+  sky: {
+    sunElev: 0.075,
+    sunAz: 0.5,
+    sunCore: [2.1, 2.3, 2.7],
+    haze: 0x161c2c,
+    hazeWarm: 0x42506e,
+    glow: 0x8a9cc8,
+    skyMid: 0x121a2e,
+    skyTop: 0x04060d,
+    hznSun: 0x44527a,
+    hznAway: 0x3a1c18,
+  },
+  fog: [24, 210],
+  light: {
+    hemi: [0x586b9e, 0x342426, 1.4],
+    sun: [0x93aee6, 1.9],
+    rim: [0xa8bcf0, 1.0],
+    dir: [-0.5, 0.75, -0.4],
+    fire: 0xff7a30,
+  },
+  post: { exposure: 1.35, sat: 1.12, bloom: 0.55 },
+  castle: null,
+  landmarks: {
+    altar: ALTAR,
+    altarH: ALTAR_H,
+    gate: GATE,
+    tent: TENT,
+    shore,
+    river: RIVER,
+    wy: WY,
+    boats: [-112, -96, -80].map((z) => ({ x: boat(z)[0], z })),
+  },
+  terrain: {
+    pave: (x, z) => (Math.hypot(x - ALTAR[0], z - ALTAR[1]) < 17 ? 0.9 : 0) + (z < -52 || z > 56 ? -3 : 0),
+    bare: (x, z) => (z > -44 && z < 58) || (z > 112 && z < 146 && x > -30 && x < 6),
+    rock: (h, x, z) => h - (z < -128 ? ALTAR_H : Math.max(0, (z - 58) / 24)),
+    cliff: { rock: 0xb0452a, dark: 0x6e2416, top: 0x7a4a34, moss: 0x3a4230, grassy: 0x4a4a30 },
+    mountains: { peakA: -0.55, peak: 26 },
+  },
+  fires: [
+    [-22, -104, 1.1],
+    [33, -70, 1.0],
+  ],
+  lightSites: [
+    [-10.5, 2, -148, 34, 12],
+    [-1.5, 2, -148, 34, 12],
+    [-10.5, 2, -172, 30, 11],
+    [-1.5, 2, -172, 30, 11],
+    [-16, 2, -96, 36, 13],
+    [10, 2, -70, 34, 12],
+    [13, 2, -46, 36, 12],
+    [31, 2, -46, 36, 12],
+    [-4, 2, 22, 32, 12],
+    [16, 2, 6, 28, 11],
+    [-18, 2, 122, 34, 12],
+    [-6, 2, 122, 34, 12],
+    [-19, 2, 152, 30, 11],
+  ],
+  hq: TENT,
+  minimap: { walls: [] },
+};

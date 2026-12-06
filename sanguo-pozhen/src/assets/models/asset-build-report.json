@@ -1,0 +1,422 @@
+{
+  "generatedAt": "2026-12-06T09:42:38.996Z",
+  "decoder": "EXT_meshopt_compression (Three.js inline meshopt_decoder.module.js ~29 KB)",
+  "assets": [
+    {
+      "assetId": "char_liubei",
+      "sourceFile": "hero_liubei.glb",
+      "outputFile": "hero_liubei.glb",
+      "users": [
+        "liubei",
+        "caocao"
+      ],
+      "sourceBytes": 3968448,
+      "runtimeBytes": 1686824,
+      "base64Bytes": 2249100,
+      "ratio": 0.425,
+      "keptClips": [
+        "wait.001",
+        "hit_to_body_02.001",
+        "walk.001",
+        "chop.001",
+        "dive.001",
+        "slash.001",
+        "angry_01.001",
+        "flip.001",
+        "cast_a_spell.001",
+        "run.001"
+      ],
+      "removedClips": [
+        "fold_arms.001"
+      ],
+      "missingClips": [],
+      "joints": 65,
+      "images": 3,
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "assetId": "char_guanyu",
+      "sourceFile": "hero_guanyu.glb",
+      "outputFile": "hero_guanyu.glb",
+      "users": [
+        "guanyu",
+        "huangzhong",
+        "xiahouyuan"
+      ],
+      "sourceBytes": 4665616,
+      "runtimeBytes": 1725236,
+      "base64Bytes": 2300316,
+      "ratio": 0.37,
+      "keptClips": [
+        "wait.001",
+        "hit_to_body_01.001",
+        "standing_relax.001",
+        "cast_a_spell.001",
+        "chop.001",
+        "angry_02.001",
+        "run.001"
+      ],
+      "removedClips": [
+        "fold_arms.001",
+        "look_around.001",
+        "frightened.001"
+      ],
+      "missingClips": [],
+      "joints": 66,
+      "images": 3,
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "assetId": "char_zhangfei",
+      "sourceFile": "hero_zhangfei.glb",
+      "outputFile": "hero_zhangfei.glb",
+      "users": [
+        "zhangfei",
+        "xiahoudun"
+      ],
+      "sourceBytes": 4168940,
+      "runtimeBytes": 1768136,
+      "base64Bytes": 2357516,
+      "ratio": 0.424,
+      "keptClips": [
+        "run.001",
+        "fall.001",
+        "chop.001",
+        "wait.001",
+        "dive.001",
+        "slash.001",
+        "angry_01.001",
+        "hit_to_body_01.001",
+        "box_02.001"
+      ],
+      "removedClips": [
+        "fold_arms.001"
+      ],
+      "missingClips": [],
+      "joints": 65,
+      "images": 3,
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "assetId": "char_zhaoyun",
+      "sourceFile": "hero_zhaoyun.glb",
+      "outputFile": "hero_zhaoyun.glb",
+      "users": [
+        "zhaoyun",
+        "zhangliao"
+      ],
+      "sourceBytes": 3758532,
+      "runtimeBytes": 1692764,
+      "base64Bytes": 2257020,
+      "ratio": 0.45,
+      "keptClips": [
+        "defeat_03.001",
+        "hit_to_body_01.001",
+        "angry_02.001",
+        "wait.001",
+        "fall.001",
+        "dive.001",
+        "chop.001",
+        "slash.001",
+        "cast_a_spell.001"
+      ],
+      "removedClips": [
+        "climb.001"
+      ],
+      "missingClips": [],
+      "joints": 65,
+      "images": 3,
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "assetId": "char_zhuge",
+      "sourceFile": "hero_zhugeliang.glb",
+      "outputFile": "hero_zhuge.glb",
+      "users": [
+        "zhugeliang"
+      ],
+      "sourceBytes": 3469024,
+      "runtimeBytes": 1492600,
+      "base64Bytes": 1990136,
+      "ratio": 0.43,
+      "keptClips": [
+        "angry_01.001",
+        "hit_to_body_01.001",
+        "cast_a_spell.001",
+        "slash.001",
+        "chop.001",
+        "defeat_03.001",
+        "run.001",
+        "wait.001"
+      ],
+      "removedClips": [
+        "hit_to_body_02.001",
+        "fold_arms.001"
+      ],
+      "missingClips": [],
+      "joints": 65,
+      "images": 3,
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "assetId": "char_lubu",
+      "sourceFile": "hero_lvbu.glb",
+      "outputFile": "boss_lubu.glb",
+      "users": [
+        "lubu",
+        "boss_lubu"
+      ],
+      "sourceBytes": 5365316,
+      "runtimeBytes": 2026392,
+      "base64Bytes": 2701856,
+      "ratio": 0.378,
+      "keptClips": [
+        "hit_to_body_01.001",
+        "box_01.001",
+        "turn.001",
+        "dive.001",
+        "wait.001",
+        "cast_a_spell.001",
+        "slash.001",
+        "idle.001",
+        "angry_01.001"
+      ],
+      "removedClips": [
+        "standing_relax.001",
+        "look_around.001"
+      ],
+      "missingClips": [],
+      "joints": 65,
+      "images": 3,
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "assetId": "char_minion",
+      "sourceFile": "minion_base.glb",
+      "outputFile": "minion_base.glb",
+      "users": [
+        "swordman",
+        "spearman",
+        "shieldman",
+        "captain",
+        "bearer",
+        "officer"
+      ],
+      "sourceBytes": 1031428,
+      "runtimeBytes": 421488,
+      "base64Bytes": 561984,
+      "ratio": 0.409,
+      "keptClips": [
+        "hit_to_body_01",
+        "idle",
+        "chop",
+        "fall"
+      ],
+      "removedClips": [],
+      "missingClips": [],
+      "joints": 65,
+      "images": 1,
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "weaponGlbId": "weapon_liubei",
+      "sourceFile": "weapon_liubei.glb",
+      "outputFile": "weapon_liubei.glb",
+      "mode": "single",
+      "sourceBytes": 479468,
+      "runtimeBytes": 104324,
+      "base64Bytes": 139100,
+      "ratio": 0.218,
+      "meshes": 1,
+      "images": 3,
+      "nodes": [
+        "tripo_node_71a5a9c8-6ca9-43ae-a963-d8e0ebf2bc16"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "weaponGlbId": "weapon_guanyu",
+      "sourceFile": "weapon_guanyu.glb",
+      "outputFile": "weapon_guanyu.glb",
+      "mode": "single",
+      "sourceBytes": 952568,
+      "runtimeBytes": 255076,
+      "base64Bytes": 340104,
+      "ratio": 0.268,
+      "meshes": 1,
+      "images": 3,
+      "nodes": [
+        "tripo_node_712c6e78-ca79-46db-818e-70a0827a9634"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "weaponGlbId": "weapon_zhangfei",
+      "sourceFile": "weapon_zhangfei.glb",
+      "outputFile": "weapon_zhangfei.glb",
+      "mode": "single",
+      "sourceBytes": 550388,
+      "runtimeBytes": 134300,
+      "base64Bytes": 179068,
+      "ratio": 0.244,
+      "meshes": 1,
+      "images": 3,
+      "nodes": [
+        "tripo_node_14ddabdc-35de-4f11-83e6-48b256ba1251"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "weaponGlbId": "weapon_zhaoyun",
+      "sourceFile": "weapon_zhaoyun.glb",
+      "outputFile": "weapon_zhaoyun.glb",
+      "mode": "single",
+      "sourceBytes": 713692,
+      "runtimeBytes": 183440,
+      "base64Bytes": 244588,
+      "ratio": 0.257,
+      "meshes": 1,
+      "images": 3,
+      "nodes": [
+        "tripo_node_b4b14f48-7d13-49ee-85d4-1f20f37c3a25"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "weaponGlbId": "weapon_zhuge",
+      "sourceFile": "weapon_zhuge.glb",
+      "outputFile": "weapon_zhuge.glb",
+      "mode": "single",
+      "sourceBytes": 541760,
+      "runtimeBytes": 129940,
+      "base64Bytes": 173256,
+      "ratio": 0.24,
+      "meshes": 1,
+      "images": 3,
+      "nodes": [
+        "tripo_node_69107ae8-0159-4b6d-af84-c0f094f560bb"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "weaponGlbId": "weapon_lubu",
+      "sourceFile": "weapon_lubu.glb",
+      "outputFile": "weapon_lubu.glb",
+      "mode": "single",
+      "sourceBytes": 451240,
+      "runtimeBytes": 184952,
+      "base64Bytes": 246604,
+      "ratio": 0.41,
+      "meshes": 1,
+      "images": 1,
+      "nodes": [
+        "tripo_node_1d018eb9-2eda-4608-990a-032107192519"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "weaponGlbId": "weapon_huangzhong",
+      "sourceFile": "weapon_huangzhong.glb",
+      "outputFile": "weapon_huangzhong.glb",
+      "mode": "split_bow_arrow",
+      "sourceBytes": 641432,
+      "runtimeBytes": 168712,
+      "base64Bytes": 224952,
+      "ratio": 0.263,
+      "meshes": 2,
+      "images": 3,
+      "nodes": [
+        "bow_body",
+        "arrow"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "weaponGlbId": "weapon_huangzhong02",
+      "sourceFile": "weapon_huangzhong02.glb",
+      "outputFile": "weapon_huangzhong02.glb",
+      "mode": "filter_quiver",
+      "sourceBytes": 622892,
+      "runtimeBytes": 120844,
+      "base64Bytes": 161128,
+      "ratio": 0.194,
+      "meshes": 1,
+      "images": 3,
+      "nodes": [
+        "quiver"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "weaponGlbId": "weapon_shield_minion",
+      "sourceFile": "weapon_shield_minion.glb",
+      "outputFile": "weapon_shield_minion.glb",
+      "mode": "filter_front_shield",
+      "sourceBytes": 618828,
+      "runtimeBytes": 117724,
+      "base64Bytes": 156968,
+      "ratio": 0.19,
+      "meshes": 1,
+      "images": 3,
+      "nodes": [
+        "shield_front"
+      ],
+      "extensionsUsed": [
+        "EXT_meshopt_compression",
+        "KHR_mesh_quantization"
+      ]
+    }
+  ],
+  "totals": {
+    "sourceBytes": 31999572,
+    "runtimeBytes": 12212752,
+    "estimatedBase64Bytes": 16283696
+  }
+}
